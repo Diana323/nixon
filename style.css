@@ -1,3 +1,69 @@
-.image-container { 
+body {
+ padding-top: 90px;
+ padding-left: 300px;
+ padding-right: 200px;
+ /* width: 1600px; */
+ font-family: "Times New Roman", Times, serif;
+}
+.container_div { 
+display: flex;
+ width: 600px;
+ /* height: 400px;   */
+ justify-content: center;
+ align-items: center;
+
+}
+.container{
+  width: 600px;
+  /*  height: 400px;   */
+   justify-content: center;
+   align-items: center;
+   margin-left: 20%;
+}
+.img{
+ width: 200px;
+ height: 200px ;
+ object-fit: cover;
+ border-radius: 40%;
+ border: 5px ; 
+
+}
+ .css-marching-ants {
+   /* width: 300px; */
+   padding: 2px;
+   background:
+    linear-gradient(90deg, #44bfc4 50%, transparent 50%) repeat-x top,
+    linear-gradient(90deg, #d43434 50%, transparent 50%) repeat-x bottom,
+    linear-gradient(0deg, #d83fbf 50%, transparent 50%) repeat-y left,
+    linear-gradient(0deg, #8b52e7 50%, transparent 50%) repeat-y right;
+   background-size: 25px 20px, 20px 20px, 20px 20px, 20px 20px;
+   animation: css-march 0.3s linear infinite;
+  }
  
+  @keyframes css-march {
+   0% {
+    background-position: 0 0, 20px 100%, 0 20px, 100% 0;
+   }
+ 
+   100% {
+    background-position: 16px 0, 0 100%, 0 0, 100% 16px;
+   }
+  }
+.section{
+ width: 800PX; 
+}
+.title
+{
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: center;
+}
+.text{
+  font-size: 16px;
+  /* line-height: ; */
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
 }
