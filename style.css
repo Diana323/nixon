@@ -5,12 +5,14 @@
 }
 
 body {
+  background-image: url(./img/ajy.jpg);
+  background-size: cover;
+  background-position: center;
   min-width: 280px;
   margin: 0;
   padding: clamp(32px, 7vw, 90px) 20px 30px;
   font-family: "Times New Roman", Times, serif;
   color: #222;
-  background: #fff;
 }
 
 main,
