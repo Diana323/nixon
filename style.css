@@ -5,9 +5,10 @@
 }
 
 body {
-  background-image: url(./img/ajy.jpg);
+  background-image: url(./img/фон.jpg);
   background-size: cover;
   background-position: center;
+  background-repeat: repeat;
   min-width: 280px;
   margin: 0;
   padding: clamp(32px, 7vw, 90px) 20px 30px;
@@ -42,6 +43,34 @@ footer .container {
   line-height: 1.1;
 }
 
+ .wrap{
+  width: 70%;
+}
+
+.wrap1 {
+  width: 100%;
+  margin-bottom: 48px;
+  margin-top: 48px;
+  padding: 16px;
+ display: flex; 
+ flex-direction: row;
+ justify-content: space-between; 
+    flex-direction: flex-start;  
+  align-items: center; 
+  gap: 50px;
+} 
+.wrap2{
+  width: 100%;
+    margin-bottom: 48px;
+    margin-top: 48px;
+    padding: 16px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-direction: flex-end;
+    align-items: center;
+    gap: 50px;
+}
 .img {
   width: clamp(160px, 24vw, 220px);
   height: clamp(160px, 24vw, 220px);
@@ -74,6 +103,7 @@ footer .container {
 
 .section {
   width: 100%;
+  background-color:  rgba(255, 255, 255, 0.6); ;
 }
 
 .title {
